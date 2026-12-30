@@ -1,0 +1,20 @@
+[
+  {
+    "superehead": "Course",
+    "head": "Made With ML",
+    "para1": "End-to-end guide on designing, testing, serving, and monitoring production machine learning systems using open-source tools.",
+    "link": "https://madewithml.com/"
+  },
+  {
+    "superehead": "Official Docs",
+    "head": "MLflow Documentation",
+    "para1": "Learn experiment tracking, model registries, and reproducible packaging for ML projects.",
+    "link": "https://mlflow.org/docs/latest/index.html"
+  },
+  {
+    "superehead": "Course",
+    "head": "MLOps Zoomcamp (DataTalks.Club)",
+    "para1": "Free community-driven course covering experiment tracking, workflow orchestration, model deployment, and monitoring.",
+    "link": "https://github.com/DataTalksClub/mlops-zoomcamp"
+  }
+]

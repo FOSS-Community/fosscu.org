@@ -1,0 +1,20 @@
+[
+  {
+    "superehead": "Official Docs",
+    "head": "PyTorch Tutorials - Learn the Basics",
+    "para1": "Step-by-step introduction to tensors, datasets, autograd, building neural networks with nn.Module, and training loops.",
+    "link": "https://pytorch.org/tutorials/beginner/basics/intro.html"
+  },
+  {
+    "superehead": "Course",
+    "head": "Practical Deep Learning for Coders (fast.ai)",
+    "para1": "Top-down practical course built on PyTorch. You train working vision, NLP, and tabular models from lesson one and gradually dig into the internals.",
+    "link": "https://course.fast.ai/"
+  },
+  {
+    "superehead": "Course",
+    "head": "Neural Networks: Zero to Hero (Andrej Karpathy)",
+    "para1": "Hands-on series building backpropagation, language models, and a GPT-style transformer from scratch in Python and PyTorch.",
+    "link": "https://karpathy.ai/zero-to-hero.html"
+  }
+]

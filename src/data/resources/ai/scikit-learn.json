@@ -1,0 +1,20 @@
+[
+  {
+    "superehead": "Official Docs",
+    "head": "Scikit-learn User Guide",
+    "para1": "One of the best-written ML docs out there. Explains supervised and unsupervised models, cross-validation, preprocessing, and pipelines with runnable examples.",
+    "link": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "superehead": "Course",
+    "head": "Machine Learning in Python with scikit-learn (INRIA)",
+    "para1": "Free MOOC created by the scikit-learn core developers themselves. Covers tabular data, overfitting, hyperparameter tuning, and model evaluation.",
+    "link": "https://inria.github.io/scikit-learn-mooc/"
+  },
+  {
+    "superehead": "Book",
+    "head": "An Introduction to Statistical Learning (ISLP)",
+    "para1": "Classic textbook with Python labs covering regression, classification, resampling, tree-based methods, and clustering.",
+    "link": "https://www.statlearning.com/"
+  }
+]
