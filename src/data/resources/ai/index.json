@@ -1,0 +1,46 @@
+{
+  "title": "AI and ML Development",
+  "description": "Curated learning path to get started with Artificial Intelligence, Machine Learning, and Deep Learning",
+  "path": [
+    {
+      "title": "Python",
+      "slug": "python",
+      "status": "foundation"
+    },
+    {
+      "title": "Math & Statistics",
+      "slug": "math",
+      "status": "foundation"
+    },
+    {
+      "title": "NumPy & Pandas",
+      "slug": "numpy-pandas",
+      "status": "data"
+    },
+    {
+      "title": "Scikit-learn",
+      "slug": "scikit-learn",
+      "status": "machine learning"
+    },
+    {
+      "title": "PyTorch",
+      "slug": "pytorch",
+      "status": "deep learning"
+    },
+    {
+      "title": "TensorFlow",
+      "slug": "tensorflow",
+      "status": "deep learning"
+    },
+    {
+      "title": "Hugging Face & LLMs",
+      "slug": "llms",
+      "status": "genai"
+    },
+    {
+      "title": "MLOps",
+      "slug": "mlops",
+      "status": "deployment"
+    }
+  ]
+}

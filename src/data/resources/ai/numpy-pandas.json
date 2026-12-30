@@ -1,0 +1,20 @@
+[
+  {
+    "superehead": "Official Docs",
+    "head": "NumPy Quickstart",
+    "para1": "Learn how n-dimensional arrays, broadcasting, indexing, and vectorized operations work in NumPy.",
+    "link": "https://numpy.org/doc/stable/user/quickstart.html"
+  },
+  {
+    "superehead": "Official Docs",
+    "head": "10 Minutes to pandas",
+    "para1": "Short walkthrough of Series, DataFrames, filtering, grouping, merging, and handling missing data.",
+    "link": "https://pandas.pydata.org/docs/user_guide/10min.html"
+  },
+  {
+    "superehead": "Interactive",
+    "head": "Kaggle Learn - Pandas",
+    "para1": "Short interactive notebook exercises that let you practice cleaning and transforming real datasets right in the browser.",
+    "link": "https://www.kaggle.com/learn/pandas"
+  }
+]

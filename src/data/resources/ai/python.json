@@ -1,0 +1,21 @@
+[
+  {
+    "superehead": "Official Docs",
+    "head": "The Python Tutorial",
+    "para1": "The official Python tutorial is a solid starting point if you already know basic programming or want an accurate reference straight from the language maintainers.",
+    "para2": "Covers data structures, modules, file I/O, classes, and the standard library.",
+    "link": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "superehead": "Course",
+    "head": "CS50's Introduction to Programming with Python",
+    "para1": "Harvard's free Python course aimed at beginners. It walks through functions, exceptions, unit tests, file I/O, and object-oriented programming with hands-on problem sets.",
+    "link": "https://cs50.harvard.edu/python/"
+  },
+  {
+    "superehead": "Book",
+    "head": "Automate the Boring Stuff with Python",
+    "para1": "A practical, free online book focused on writing small scripts that actually get work done rather than dry theory.",
+    "link": "https://automatetheboringstuff.com/"
+  }
+]

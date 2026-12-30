@@ -1,14 +1,26 @@
-"use client"
-import { Spotlight } from "@/components/ui/spotlight";
-import { BackgroundLines } from "@/components/ui/background-lines";
-import { FloatingNav } from "@/components/ui/floating-navbar";
-import { FloatingParticles } from "@/components/ui/floating-particles";
+"use client";
+import dynamic from "next/dynamic";
+import Link from "next/link";
 import { motion } from "framer-motion";
+import { FloatingNav } from "@/components/ui/floating-navbar";
+import { BackgroundLines } from "@/components/ui/background-lines";
+import { Footer } from "@/components/Footer";
+import aiData from "@/data/resources/ai/index.json";
 
-export default function Web3Resources() {
+const FloatingParticles = dynamic(
+  () => import("@/components/ui/floating-particles").then((mod) => mod.FloatingParticles),
+  { ssr: false }
+);
+
+const Spotlight = dynamic(
+  () => import("@/components/ui/spotlight").then((mod) => mod.Spotlight),
+  { ssr: false }
+);
+
+export default function AIResources() {
   return (
     <div className="min-h-screen w-full bg-black/[0.96] antialiased relative overflow-hidden">
-      <FloatingNav/>
+      <FloatingNav />
       <div className="absolute inset-0 z-[1] pointer-events-none">
         <BackgroundLines className="h-full bg-transparent">
           <></>
@@ -34,26 +46,47 @@ export default function Web3Resources() {
               AI and ML Development Path
             </h1>
             <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
-              We&apos;re currently curating the best resources for AI and ML development. 
-              Check back soon for comprehensive guides and tutorials.
+              {aiData.description}
             </p>
           </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="flex justify-center"
-          >
-            <div className="p-8 rounded-lg backdrop-blur-sm border border-white/10 max-w-2xl">
-              <p className="text-gray-400 text-center">
-                Our team is working hard to bring you high-quality AI and ML development resources. 
-                
-              </p>
-            </div>
-          </motion.div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+            {aiData.path.map((item, index) => (
+              <motion.div
+                key={item.slug}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="relative"
+              >
+                <Link href={`/resources/ai/${item.slug}`}>
+                  <div className="p-6 rounded-lg backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all duration-500 bg-black/40 h-full">
+                    <div className="flex flex-col items-center text-center">
+                      <h3 className="text-xl font-semibold text-white mb-2">
+                        {item.title}
+                      </h3>
+                      <span className="text-sm text-gray-400 uppercase">
+                        {item.status}
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="mt-16 text-center">
+            <Link
+              href="/resources"
+              className="text-sm text-neutral-400 hover:text-white transition-colors"
+            >
+              ← Back to Resources
+            </Link>
+          </div>
         </div>
       </div>
+
+      <Footer />
     </div>
   );
 }

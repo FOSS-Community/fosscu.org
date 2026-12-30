@@ -1,0 +1,20 @@
+[
+  {
+    "superehead": "Visual Series",
+    "head": "3Blue1Brown - Essence of Linear Algebra",
+    "para1": "Builds geometric intuition for vectors, matrices, linear transformations, determinants, and eigenvalues. Much easier to retain than memorizing formulas.",
+    "link": "https://www.3blue1brown.com/topics/linear-algebra"
+  },
+  {
+    "superehead": "Book",
+    "head": "Mathematics for Machine Learning",
+    "para1": "Free PDF textbook covering linear algebra, analytic geometry, matrix decompositions, vector calculus, probability, and optimization with direct ties to ML algorithms.",
+    "link": "https://mml-book.github.io/"
+  },
+  {
+    "superehead": "Course",
+    "head": "Khan Academy - Statistics and Probability",
+    "para1": "Good refresher on distributions, conditional probability, Bayes' theorem, and hypothesis testing before jumping into statistical learning.",
+    "link": "https://www.khanacademy.org/math/statistics-probability"
+  }
+]

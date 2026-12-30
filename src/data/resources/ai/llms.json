@@ -1,0 +1,20 @@
+[
+  {
+    "superehead": "Course",
+    "head": "Hugging Face LLM Course",
+    "para1": "Free course walking through the Transformers library, tokenizers, fine-tuning pretrained models, and sharing models on the Hub.",
+    "link": "https://huggingface.co/learn/llm-course"
+  },
+  {
+    "superehead": "Guide",
+    "head": "The Illustrated Transformer",
+    "para1": "Clear visual breakdown of self-attention, multi-head attention, and the encoder-decoder architecture behind modern LLMs.",
+    "link": "https://jalammar.github.io/illustrated-transformer/"
+  },
+  {
+    "superehead": "Docs",
+    "head": "Prompt Engineering Guide",
+    "para1": "Open-source collection of techniques, papers, and practical examples for working with large language models and RAG workflows.",
+    "link": "https://www.promptingguide.ai/"
+  }
+]

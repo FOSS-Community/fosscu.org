@@ -1,0 +1,20 @@
+[
+  {
+    "superehead": "Official Docs",
+    "head": "TensorFlow 2 Quickstart for Beginners",
+    "para1": "Introduces Keras high-level APIs for defining, compiling, training, and evaluating neural networks in TensorFlow.",
+    "link": "https://www.tensorflow.org/tutorials/quickstart/beginner"
+  },
+  {
+    "superehead": "Official Docs",
+    "head": "Keras Developer Guides",
+    "para1": "Covers the Functional API, custom training loops, callbacks, transfer learning, and model serialization.",
+    "link": "https://keras.io/guides/"
+  },
+  {
+    "superehead": "Course",
+    "head": "Google Machine Learning Crash Course",
+    "para1": "Self-study guide with interactive visualizations covering core ML concepts, neural networks, and embeddings.",
+    "link": "https://developers.google.com/machine-learning/crash-course"
+  }
+]
